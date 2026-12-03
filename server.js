@@ -14,7 +14,7 @@ let nextId = 2;
 const menu = [
   { id: 1, categoria: 'bebidas', nombre: 'Americano', precio: 60 },
   { id: 2, categoria: 'bebidas', nombre: 'Espresso', precio: 34 },
-  { id: 3, categoria: 'alimentos', nombre: 'Chilaquiles', precio: 93 },
+  { id: 3, categoria: 'alimentos', nombre: 'Pan dulce', precio: 93 },
   { id: 4, categoria: 'panaderia', nombre: 'Rol de Canela', precio: 29 }
 ];
 
