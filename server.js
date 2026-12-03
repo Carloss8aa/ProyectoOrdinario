@@ -12,7 +12,7 @@ let contactos = [
 let nextId = 2;
 
 const menu = [
-  { id: 1, categoria: 'bebidas', nombre: 'Long Black', precio: 39 },
+  { id: 1, categoria: 'bebidas', nombre: 'Long Black', precio: 60 },
   { id: 2, categoria: 'bebidas', nombre: 'Espresso', precio: 34 },
   { id: 3, categoria: 'alimentos', nombre: 'Chilaquiles', precio: 93 },
   { id: 4, categoria: 'panaderia', nombre: 'Rol de Canela', precio: 29 }
@@ -89,6 +89,7 @@ app.delete('/api/contactos/:id', (req, res) => {
   res.status(200).json({ message: 'Contacto eliminado', eliminado });
 });
 
-app.listen(3000, () => {
-  console.log('Cafele Zakia corriendo en http://localhost:3000');
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`Cafele Zakia corriendo en el puerto ${PORT}`);
 });
